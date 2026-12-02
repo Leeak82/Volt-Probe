@@ -145,3 +145,7 @@ tracking.
   precisely; SUSPECT means "look closer", not a resistance value.
 - Power probe is low-current only (see above).
 - **Tested on real hardware Dec 1, 2026** — see the note at the top.
+
+## Support
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/anthonyleebuilds)
